@@ -13,7 +13,7 @@ GIDEON: Топологическая база данных Семинара №8
 
 Результаты квантовых измерений (IBM Quantum).
 
-[Интерактивный эмулятор GIDEON](https://www.google.com/search?q=https://sfiraliumlab-ux-gideon-quantum-topology-app-d07o7o.streamlit.app/) ([https://gideon-quantum-topology-8ihhwsnfeonvr7u9vkhnan.streamlit.app/])
+[Интерактивный эмулятор GIDEON](https://gideon-quantum-topology-8ihhwsnfeonvr7u9vkhnan.streamlit.app/)
 
 3D-визуализация структуры Сфирали.
 
